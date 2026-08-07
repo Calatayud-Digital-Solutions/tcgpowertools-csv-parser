@@ -1,0 +1,11 @@
+Name,Expansion,Set,Quantity,Condition,Foil,Price,Language,Scryfall ID,Collector Number,Comment
+Lightning Bolt,Magic 2011,M11,4,NM,No,1.50,ENG,e3285e6a-c397-4bfa-9e8a-example,70,
+"Assault, Battery",Ravnica: City of Guilds,RAV,1,EX,Yes,3.25,ENG,,96/97,split card
+Sol Ring,Commander Legends,CMR,2,NM,X,0.80,ENG,,345,
+Counterspell,Commander Legends: Battle for Baldur's Gate,CLB,3,LP,false,0.40,ENG,,111,
+Brainstorm,Ice Age,ICE,1,GD,0,0.00,ENG,,70,price zero edge case
+Éspéculo de la Mente,Magic Online Promos,PRM,1,NM,No,12.00,ES,,123,
+"Akroma, Angel of Wrath",Legions,LGN,1,NM,Sí,8.90,ENG,,1,
+Path to Exile,Conflux,CON,2,NM,Ja,2.10,DE,,15,
+Swords to Plowshares,Ice Age,ICE,4,MT,No,4.00,ENG,,54,
+Command Tower,Commander Legends,CMR,1,PO,No,0.25,ENG,,350,heavily played

@@ -1,0 +1,42 @@
+{
+  "name": "@calatayud-digital-solutions/tcgpowertools-csv-parser",
+  "version": "1.0.0",
+  "description": "Parse and normalize TCG Power Tools CSV stock exports for Magic: The Gathering collections and listings",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "keywords": [
+    "tcgpowertools",
+    "tcg-power-tools",
+    "mtg",
+    "magic",
+    "csv",
+    "parser",
+    "trading-cards",
+    "collection",
+    "stock"
+  ],
+  "author": "Calatayud Digital Solutions",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/calatayud-digital-solutions/tcgpowertools-csv-parser"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublish": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
